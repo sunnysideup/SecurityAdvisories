@@ -746,7 +746,6 @@
         "phanan/koel": "<=9.7",
         "pheditor/pheditor": "<2.0.8",
         "phenx/php-svg-lib": "<0.5.2",
-        "php": "<8.2.37|>=8.3,<8.3.38|>=8.4,<8.4.29|>=8.5,<8.5.14|>=8.6,<8.6.1",
         "php-censor/php-censor": "<2.0.13|>=2.1,<2.1.5",
         "php-mod/curl": "<2.3.2",
         "php-standard-library/h2": ">=6.1,<6.1.2|>=6.2,<6.2.1",
